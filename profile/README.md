@@ -6,7 +6,7 @@
 
 ## 交互与图形
 
-[excalidraw](https://github.com/AbooutWeb/excalidraw) · [echartJs](https://github.com/AbooutWeb/echartJs) · [marzipano](https://github.com/AbooutWeb/marzipano) · [twemoji](https://github.com/AbooutWeb/twemoji)
+[excalidraw](https://github.com/AbooutWeb/excalidraw) · [echartJs](https://github.com/AbooutWeb/echartJs) · [marzipano](https://github.com/AbooutWeb/marzipano) · [twemoji](https://github.com/AbooutWeb/twemoji) · [Long-breath-to-cover-my-tears/camera-controls](https://github.com/Long-breath-to-cover-my-tears/camera-controls)
 
 ## 开发与发布
 
