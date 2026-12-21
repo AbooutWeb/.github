@@ -10,7 +10,9 @@
 
 ## 开发与发布
 
-[awesome-wechat-weapp](https://github.com/AbooutWeb/awesome-wechat-weapp) · [hugo](https://github.com/AbooutWeb/hugo) · [html_css_javascript](https://github.com/AbooutWeb/html_css_javascript) · [AboutServer/ladybird（浏览器）](https://github.com/AboutServer/ladybird)
+[socket.io（实时通信与前后端示例）](https://github.com/AbooutWeb/socket.io)
+
+[awesome-wechat-weapp](https://github.com/AbooutWeb/awesome-wechat-weapp) · [hugo](https://github.com/AbooutWeb/hugo) · [html_css_javascript](https://github.com/AbooutWeb/html_css_javascript) · [AboutCPP/ladybird（浏览器）](https://github.com/AboutCPP/ladybird)
 
 ## 相关方向
 
