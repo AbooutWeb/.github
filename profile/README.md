@@ -16,7 +16,7 @@
 
 ## 相关方向
 
-[桌面工具与创客项目](https://github.com/AboutToy) · [游戏服务端与网络](https://github.com/AboutServer)
+[桌面工具与创客项目](https://github.com/AboutToy) · [服务端框架与后端组件](https://github.com/AboutServer)
 
 ## 网络通信专题
 
